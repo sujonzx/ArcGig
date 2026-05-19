@@ -1,0 +1,16 @@
+{
+  "name": "arcgig",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile":  "npx hardhat compile",
+    "deploy":   "npx hardhat run scripts/deploy.js --network arcTestnet",
+    "test":     "npx hardhat test",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0",
+    "dotenv": "^16.4.5"
+  }
+}
